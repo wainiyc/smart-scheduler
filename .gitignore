@@ -1,0 +1,27 @@
+# Python 编译缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时数据（示例/用户数据库、日志、导出）
+data/*.db
+data/*.db-journal
+data/logs/
+data/exports/
+dist/data/
+*.log
+
+# 大体积构建产物（本地保留，仓库只记 SHA-256）
+*.exe
+*.pkg
+*.pyz
+build/pyi_work/
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

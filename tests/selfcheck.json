@@ -1,0 +1,117 @@
+[
+  {
+    "name": "首次建库与示例数据",
+    "ok": true,
+    "detail": "建库 1.1s；6 班/12 教师/10 教室/72 教学计划"
+  },
+  {
+    "name": "禁排/预排/连堂/互斥/偏好规则齐备",
+    "ok": true,
+    "detail": "{'rule_unavail': 6, 'preassign': 7, 'rule_double': 2, 'rule_mutex_teacher': 1, 'rule_mutex_course': 1, 'rule_pref': 6, 'room_course_compat': 12}"
+  },
+  {
+    "name": "首次启动自动生成示例课表",
+    "ok": true,
+    "detail": "180 节"
+  },
+  {
+    "name": "自动排课运行完成",
+    "ok": true,
+    "detail": "0.1s；排入 180/180 课时"
+  },
+  {
+    "name": "排课结果含报告/未排清单/建议/日志",
+    "ok": true,
+    "detail": "建议 0 条，日志 1 条"
+  },
+  {
+    "name": "排课结果无硬冲突",
+    "ok": true,
+    "detail": "硬冲突 0；软约束 0"
+  },
+  {
+    "name": "多次运行生成独立版本",
+    "ok": true,
+    "detail": "版本数 2"
+  },
+  {
+    "name": "冲突检测可拦截非法拖动",
+    "ok": true,
+    "detail": "检测到 3 项冲突"
+  },
+  {
+    "name": "强排允许放置并记录警告日志",
+    "ok": true,
+    "detail": "警告 3 条，调课日志 3 条"
+  },
+  {
+    "name": "调课可撤销",
+    "ok": true,
+    "detail": "撤销后恢复原课表"
+  },
+  {
+    "name": "课程锁定/解锁",
+    "ok": true,
+    "detail": "id=182 first=True second=False"
+  },
+  {
+    "name": "一键清空班级课表",
+    "ok": true,
+    "detail": "清空 30 节并撤销"
+  },
+  {
+    "name": "课表发布标记",
+    "ok": true,
+    "detail": "version #2"
+  },
+  {
+    "name": "版本回滚与对比",
+    "ok": true,
+    "detail": "回滚到 #3，相同 180 项"
+  },
+  {
+    "name": "Excel 模板下载与批量导入",
+    "ok": true,
+    "detail": "新增 1/更新 0/错误 0"
+  },
+  {
+    "name": "班级课表 Excel 导出",
+    "ok": true,
+    "detail": "6299 字节"
+  },
+  {
+    "name": "批量导出（多 Sheet）",
+    "ok": true,
+    "detail": "6 个 Sheet"
+  },
+  {
+    "name": "统计报表 Excel 导出",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "课表 PDF 导出",
+    "ok": true,
+    "detail": "4553 字节"
+  },
+  {
+    "name": "教师/班级/教室/概览统计",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "多周循环周次过滤",
+    "ok": true,
+    "detail": "循环第2周课程仅在全部/第2周视图出现"
+  },
+  {
+    "name": "本地 H5 课表服务",
+    "ok": true,
+    "detail": "146345 字节；http://127.0.0.1:59732/"
+  },
+  {
+    "name": "SQLite 持久化（关闭重开）",
+    "ok": true,
+    "detail": "540 条排课保留"
+  }
+]

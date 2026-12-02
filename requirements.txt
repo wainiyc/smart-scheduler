@@ -1,0 +1,17 @@
+# 智能排课系统 SmartScheduler —— 运行 / 开发依赖
+# 安装：python -m pip install -r requirements.txt
+
+# GUI 框架（含 QtSvg，用于内嵌矢量图标）
+PySide6>=6.6
+
+# Excel 导入导出
+openpyxl>=3.1
+
+# PDF 导出（内置 STSong-Light 中文字体，无需系统字体文件）
+reportlab>=4.0
+
+# 打包工具（仅重新打包时需要，运行 exe 不需要）
+PyInstaller>=6.0
+
+# 仅用于开发期生成内嵌 PNG/ICO 图标，运行时不依赖
+Pillow>=10.0
